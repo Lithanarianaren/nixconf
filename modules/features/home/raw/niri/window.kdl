@@ -1,0 +1,23 @@
+prefer-no-csd
+window-rule {
+  clip-to-geometry true
+  open-floating false
+  draw-border-with-background false
+  background-effect {
+    blur true
+  }
+}
+blur {
+  passes 1
+  offset 3
+  noise 0.02
+  saturation 1.5
+}
+window-rule {
+  match is-focused=true
+  opacity 1.0
+}
+window-rule {
+  match is-focused=false
+  opacity 0.9
+}

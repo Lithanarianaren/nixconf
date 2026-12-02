@@ -1,0 +1,7 @@
+spawn-at-startup "noctalia"
+
+include "layout.kdl"
+include "keybinds.kdl"
+include "inputs.kdl"
+include "rules.kdl"
+include "window.kdl"

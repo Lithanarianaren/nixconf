@@ -1,0 +1,29 @@
+cursor {
+  xcursor-theme "Bibata-Original-Amber"
+  xcursor-size 24
+}
+
+layer-rule {
+  match namespace="^noctalia-wallpaper"
+  place-within-backdrop true
+}
+
+layout {
+  background-color "transparent"
+  gaps 8
+  focus-ring {
+    off
+    width 2
+    active-color "#fec380"
+    inactive-color "#627ed4"
+    urgent-color "#bd5154"
+  }
+  border {
+    on
+    width 2
+    active-color "#fec380"
+    inactive-color "#627ed4"
+    urgent-color "#bd5154"
+  }
+}
+
